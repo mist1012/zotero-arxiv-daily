@@ -64,7 +64,7 @@ VENUE_PATTERNS = {
     ),
     "ICCV": (
         r"\bICCV\b"
-        r"|International Conference on Computer Vision"
+        r"|International Conference on Computer Vision\b(?!\s+(?:and|&)\s+Image Processing\b)"
     ),
     "ECCV": (
         r"\bECCV\b"
